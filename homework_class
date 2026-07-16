@@ -1,0 +1,16 @@
+class Videogame:
+    def __init__(self,name,type):
+        self.n = name
+        self.t = type
+    
+    def show_videogame(self):
+        print(f"this is {self.n}, the type of game is a {self.t}")
+    
+    def get_videogame(self,name):
+        self.n = name
+        print(self.n,self.t)
+
+minecraft = Videogame("minecraft","Open world game")
+print(minecraft)
+minecraft.show_videogame()
+minecraft.get_videogame("Minecraft")
